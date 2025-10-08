@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home | Dhrub Kumar Thakur</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body {
+    background-color: rgba(0,0,0,0.05);
+    color: #222;
+}
+
+/* Main container */
+.main-container {
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background-color: brown;
+    color: white;
+    min-height: 100vh;
+    padding: 20px;
+    position: fixed;
+}
+
+.sidebar img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: block;
+    margin: 10px auto;
+    border: 3px solid white;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.sidebar h3 {
+    text-align: center;
+    color: yellow;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.contact p, .contact span {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+/* Media / Social */
+.media {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.media img {
+    height: 35px;
+    width: 35px;
+    border-radius: 50%;
+    padding: 5px;
+    background-color: white;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.media img:hover {
+    transform: scale(1.2);
+    background-color: #ffcc00;
+}
+
+/* Main content */
+.main-part {
+    margin-left: 270px;
+    padding: 20px;
+    flex: 1;
+}
+
+/* Navigation */
+.navigation {
+    display: flex;
+    justify-content: flex-end;
+    background-color: blueviolet;
+    padding: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navigation a:hover {
+    color: #ffcc00;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    margin-top: 60px;
+    padding: 30px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 15px;
+}
+
+.hero h1 {
+    font-size: 2.5em;
+    color: brown;
+}
+
+.hero h1 span {
+    color: blueviolet;
+}
+
+.hero h2 {
+    margin-top: 10px;
+    color: #444;
+}
+
+.hero p {
+    margin-top: 15px;
+    font-size: 1em;
+    color: #555;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: blueviolet;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #ffcc00;
+    color: black;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .main-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        position: relative;
+        text-align: center;
+    }
+
+    .main-part {
+        margin-left: 0;
+    }
+
+    .media {
+        justify-content: center;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<div class="main-container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <img src="Dhrub Kumar Thakur.jpg" alt="Profile Picture">
+        <h2>Dhrub Kumar Thakur</h2>
+        <h3>Frontend Developer</h3>
+        <hr>
+        <div class="contact">
+            <p>📧 Gmail: dhrubkumarthakur267@gmail.com</p>
+            <span>📞 Phone: 7209054039</span>
+        </div>
+
+        <div class="media">
+            <a href="https://www.geeksforgeeks.org/user/dhrubkumarkx8y/" target="_blank">
+                <img src="https://simpleicons.org/icons/geeksforgeeks.svg" alt="GFG">
+            </a>
+            <a href="https://www.linkedin.com/in/dhrub-kumar-thakur-521510291" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn">
+            </a>
+            <div class="github">
+                    <a href="https://github.com/dhrub267" target="-blank">
+                        <img src="https://simpleicons.org/icons/github.svg" alt="github" style="height:30px; width:30px;">
+                    </a>
+                 </div>
+        </div>
+    </div>
+
+    <!-- Main part -->
+    <div class="main-part">
+
+        <!-- Navigation -->
+        <div class="navigation">
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skill.html">Skill</a>
+            <a href="certificate.html">Certificate</a>
+        </div>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Hi, I'm <span>Dhrub Kumar Thakur</span></h1>
+            <h2>Frontend Developer | Java Learner</h2>
+            <p>Welcome to my portfolio! I design and build modern web experiences using HTML, CSS, and JavaScript.</p>
+            <a href="about.html" class="btn">Know More →</a>
+        </section>
+
+    </div>
+</div>
+
+</body>
+</html>

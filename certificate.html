@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Certificates | Dhrub Kumar Thakur</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: rgba(0,0,0,0.05);
+    color: #222;
+    padding: 20px;
+}
+
+/* Heading */
+h1 {
+    background-color: rgba(128,128,128,0.7);
+    padding: 15px;
+    text-align: center;
+    color: brown;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+/* Certificates container */
+.main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Each certificate card */
+.java {
+    width: 300px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Hover effect */
+.java:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* PDF iframe */
+.java iframe {
+    width: 100%;
+    height: 300px;
+    border: none;
+    border-radius: 10px;
+}
+
+/* Certificate title link */
+.java a {
+    display: block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: blueviolet;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.java a:hover {
+    color: brown;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .main {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .java {
+        width: 90%;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<h1><strong><u>My Certificates</u></strong></h1>
+
+<div class="main">
+
+    <!-- Certificate 1 -->
+    <div class="java">
+        <iframe src="./Oops.pdf"></iframe>
+        <a href="./Oops.pdf" target="_blank">View Oops Certificate by Infosys</a>
+    </div>
+
+    <!-- Certificate 2 -->
+    <div class="java">
+        <iframe src="Full Stack Development Certificate by Infosys.pdf"></iframe>
+        <a href="Full Stack Development Certificate by Infosys.pdf" target="_blank">View Full Stack Certificate by Infosys</a>
+    </div>
+
+    <!-- Certificate 3 -->
+    <div class="java">
+        <iframe src="Java-Certificate_Free-Java-Certification-Course-Hindi_Dhrub-Kumar-Thakur.pdf"></iframe>
+        <a href="Java-Certificate_Free-Java-Certification-Course-Hindi_Dhrub-Kumar-Thakur.pdf" target="_blank">View Java Programming Certificate by Data-flair</a>
+    </div>
+
+    <!-- Certificate 4 -->
+    <div class="java">
+        <iframe src="SkillDzire.pdf"></iframe>
+        <a href="SkillDzire.pdf" target="_blank">View Internship Certificate by SkillDzire</a>
+    </div>
+
+    <!-- Certificate 5 -->
+    <div class="java">
+        <iframe src="Edureka - Internship Certificate.pdf"></iframe>
+        <a href="Edureka - Internship Certificate.pdf" target="_blank">View Internship Certificate by Edureka</a>
+    </div>
+
+    <!-- Certificate 6 -->
+    <div class="java">
+        <iframe src="StanfordOnline CSX0001 Certificate _ edX.pdf"></iframe>
+        <a href="StanfordOnline CSX0001 Certificate _ edX.pdf" target="_blank">View Certificate by StanfordOnline</a>
+    </div>
+
+    <!-- Certificate 7 -->
+    <div class="java">
+        <iframe src="Mege_Certificate_pdf copy.pdf"></iframe>
+        <a href="Mege_Certificate_pdf copy.pdf" target="_blank">View Mega Certificate</a>
+    </div>
+
+</div>
+
+</body>
+</html>
